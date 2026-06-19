@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página de puntajes por equipo generados aleatoriamente.">
+  <title>Puntajes por Equipo</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      color: #222222;
+      margin: 0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #1d4e6b;
+      margin-bottom: 20px;
+    }
+
+    table {
+      width: 300px;
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+
+    caption {
+      font-size: 0.95em;
+      color: #444444;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    table th {
+      background-color: #1d4e6b;
+      color: #ffffff;
+      padding: 10px 16px;
+      font-size: 1em;
+    }
+
+    table td {
+      padding: 9px 16px;
+      border-bottom: 1px solid #dddddd;
+      font-size: 0.95em;
+    }
+
+    table tr:nth-child(even) td {
+      background-color: #e8f0f5;
+    }
+
+    table tr:nth-child(odd) td {
+      background-color: #ffffff;
+    }
+
+    p.suma {
+      margin-top: 20px;
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #1d4e6b;
+    }
+
+    p.guardado {
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #2e6b3e;
+    }
+
+    p.mail-ok {
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #2e6b3e;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <h1>Puntajes por Equipo</h1>
+
+    <table aria-describedby="descripcion-tabla">
+      <caption id="descripcion-tabla">Puntajes aleatorios asignados a cada equipo</caption>
+      <thead>
+        <tr>
+          <th scope="col">Equipo</th>
+          <th scope="col">Puntaje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>equipo1</td><td>74</td></tr>
+        <tr><td>equipo2</td><td>23</td></tr>
+        <tr><td>equipo3</td><td>58</td></tr>
+        <tr><td>equipo4</td><td>91</td></tr>
+      </tbody>
+    </table>
+
+    <p class="suma">Suma total: 246</p>
+    <p class="guardado" role="status">&#10004; Datos guardados en la base de datos MySQL.</p>
+    <p class="mail-ok" role="status">&#10004; Correo enviado con la suma total.</p>
+
+  </main>
+
+</body>
+</html>
